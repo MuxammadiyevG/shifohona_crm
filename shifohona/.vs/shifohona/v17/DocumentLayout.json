@@ -1,0 +1,269 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\kali\\source\\repos\\shifohona\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{F208BCC1-F764-4216-8EAE-653A4C8384BA}|shifohona.csproj|C:\\Users\\kali\\source\\repos\\shifohona\\billingform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F208BCC1-F764-4216-8EAE-653A4C8384BA}|shifohona.csproj|solutionrelative:billingform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F208BCC1-F764-4216-8EAE-653A4C8384BA}|shifohona.csproj|C:\\Users\\kali\\source\\repos\\shifohona\\billingform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{F208BCC1-F764-4216-8EAE-653A4C8384BA}|shifohona.csproj|solutionrelative:billingform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F208BCC1-F764-4216-8EAE-653A4C8384BA}|shifohona.csproj|C:\\Users\\kali\\source\\repos\\shifohona\\patientsform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F208BCC1-F764-4216-8EAE-653A4C8384BA}|shifohona.csproj|solutionrelative:patientsform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F208BCC1-F764-4216-8EAE-653A4C8384BA}|shifohona.csproj|C:\\Users\\kali\\source\\repos\\shifohona\\patientsform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{F208BCC1-F764-4216-8EAE-653A4C8384BA}|shifohona.csproj|solutionrelative:patientsform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F208BCC1-F764-4216-8EAE-653A4C8384BA}|shifohona.csproj|C:\\Users\\kali\\source\\repos\\shifohona\\mainform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F208BCC1-F764-4216-8EAE-653A4C8384BA}|shifohona.csproj|solutionrelative:mainform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F208BCC1-F764-4216-8EAE-653A4C8384BA}|shifohona.csproj|C:\\Users\\kali\\source\\repos\\shifohona\\mainform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{F208BCC1-F764-4216-8EAE-653A4C8384BA}|shifohona.csproj|solutionrelative:mainform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F208BCC1-F764-4216-8EAE-653A4C8384BA}|shifohona.csproj|C:\\Users\\kali\\source\\repos\\shifohona\\doctorsform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F208BCC1-F764-4216-8EAE-653A4C8384BA}|shifohona.csproj|solutionrelative:doctorsform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F208BCC1-F764-4216-8EAE-653A4C8384BA}|shifohona.csproj|C:\\Users\\kali\\source\\repos\\shifohona\\doctorsform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{F208BCC1-F764-4216-8EAE-653A4C8384BA}|shifohona.csproj|solutionrelative:doctorsform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F208BCC1-F764-4216-8EAE-653A4C8384BA}|shifohona.csproj|C:\\Users\\kali\\source\\repos\\shifohona\\reportsform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F208BCC1-F764-4216-8EAE-653A4C8384BA}|shifohona.csproj|solutionrelative:reportsform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F208BCC1-F764-4216-8EAE-653A4C8384BA}|shifohona.csproj|C:\\Users\\kali\\source\\repos\\shifohona\\reportsform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{F208BCC1-F764-4216-8EAE-653A4C8384BA}|shifohona.csproj|solutionrelative:reportsform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F208BCC1-F764-4216-8EAE-653A4C8384BA}|shifohona.csproj|C:\\Users\\kali\\source\\repos\\shifohona\\appointmentsform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F208BCC1-F764-4216-8EAE-653A4C8384BA}|shifohona.csproj|solutionrelative:appointmentsform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F208BCC1-F764-4216-8EAE-653A4C8384BA}|shifohona.csproj|C:\\Users\\kali\\source\\repos\\shifohona\\appointmentsform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{F208BCC1-F764-4216-8EAE-653A4C8384BA}|shifohona.csproj|solutionrelative:appointmentsform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F208BCC1-F764-4216-8EAE-653A4C8384BA}|shifohona.csproj|c:\\users\\kali\\source\\repos\\shifohona\\appointmentsform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F208BCC1-F764-4216-8EAE-653A4C8384BA}|shifohona.csproj|solutionrelative:appointmentsform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F208BCC1-F764-4216-8EAE-653A4C8384BA}|shifohona.csproj|c:\\users\\kali\\source\\repos\\shifohona\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F208BCC1-F764-4216-8EAE-653A4C8384BA}|shifohona.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F208BCC1-F764-4216-8EAE-653A4C8384BA}|shifohona.csproj|C:\\Users\\kali\\source\\repos\\shifohona\\databasehelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F208BCC1-F764-4216-8EAE-653A4C8384BA}|shifohona.csproj|solutionrelative:databasehelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 6,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "AppointmentsForm.cs",
+              "DocumentMoniker": "C:\\Users\\kali\\source\\repos\\shifohona\\AppointmentsForm.cs",
+              "RelativeDocumentMoniker": "AppointmentsForm.cs",
+              "ToolTip": "C:\\Users\\kali\\source\\repos\\shifohona\\AppointmentsForm.cs",
+              "RelativeToolTip": "AppointmentsForm.cs",
+              "ViewState": "AgIAAFkAAAAAAAAAAAAIwKQAAAByAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-23T06:03:19.91Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "MainForm.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\kali\\source\\repos\\shifohona\\MainForm.cs",
+              "RelativeDocumentMoniker": "MainForm.cs",
+              "ToolTip": "C:\\Users\\kali\\source\\repos\\shifohona\\MainForm.cs [Design]",
+              "RelativeToolTip": "MainForm.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-23T05:54:10.4Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "MainForm.cs",
+              "DocumentMoniker": "C:\\Users\\kali\\source\\repos\\shifohona\\MainForm.cs",
+              "RelativeDocumentMoniker": "MainForm.cs",
+              "ToolTip": "C:\\Users\\kali\\source\\repos\\shifohona\\MainForm.cs",
+              "RelativeToolTip": "MainForm.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAJwAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-23T05:54:16.912Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "PatientsForm.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\kali\\source\\repos\\shifohona\\PatientsForm.cs",
+              "RelativeDocumentMoniker": "PatientsForm.cs",
+              "ToolTip": "C:\\Users\\kali\\source\\repos\\shifohona\\PatientsForm.cs [Design]",
+              "RelativeToolTip": "PatientsForm.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-23T05:55:18.275Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "PatientsForm.cs",
+              "DocumentMoniker": "C:\\Users\\kali\\source\\repos\\shifohona\\PatientsForm.cs",
+              "RelativeDocumentMoniker": "PatientsForm.cs",
+              "ToolTip": "C:\\Users\\kali\\source\\repos\\shifohona\\PatientsForm.cs",
+              "RelativeToolTip": "PatientsForm.cs",
+              "ViewState": "AgIAAKAAAAAAAAAAAAAAAKoAAABOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-23T05:56:02.145Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "BillingForm.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\kali\\source\\repos\\shifohona\\BillingForm.cs",
+              "RelativeDocumentMoniker": "BillingForm.cs",
+              "ToolTip": "C:\\Users\\kali\\source\\repos\\shifohona\\BillingForm.cs [Design]",
+              "RelativeToolTip": "BillingForm.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-23T05:57:42.015Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "BillingForm.cs",
+              "DocumentMoniker": "C:\\Users\\kali\\source\\repos\\shifohona\\BillingForm.cs",
+              "RelativeDocumentMoniker": "BillingForm.cs",
+              "ToolTip": "C:\\Users\\kali\\source\\repos\\shifohona\\BillingForm.cs",
+              "RelativeToolTip": "BillingForm.cs",
+              "ViewState": "AgIAAO0AAAAAAAAAAAAwwIwBAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-23T05:57:46.545Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "DoctorsForm.cs",
+              "DocumentMoniker": "C:\\Users\\kali\\source\\repos\\shifohona\\DoctorsForm.cs",
+              "RelativeDocumentMoniker": "DoctorsForm.cs",
+              "ToolTip": "C:\\Users\\kali\\source\\repos\\shifohona\\DoctorsForm.cs",
+              "RelativeToolTip": "DoctorsForm.cs",
+              "ViewState": "AgIAAIwAAAAAAAAAAAAAAJYAAABNAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-23T06:02:24.173Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "DoctorsForm.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\kali\\source\\repos\\shifohona\\DoctorsForm.cs",
+              "RelativeDocumentMoniker": "DoctorsForm.cs",
+              "ToolTip": "C:\\Users\\kali\\source\\repos\\shifohona\\DoctorsForm.cs [Design]",
+              "RelativeToolTip": "DoctorsForm.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-23T06:02:21.903Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "ReportsForm.cs",
+              "DocumentMoniker": "C:\\Users\\kali\\source\\repos\\shifohona\\ReportsForm.cs",
+              "RelativeDocumentMoniker": "ReportsForm.cs",
+              "ToolTip": "C:\\Users\\kali\\source\\repos\\shifohona\\ReportsForm.cs",
+              "RelativeToolTip": "ReportsForm.cs",
+              "ViewState": "AgIAAIQAAAAAAAAAAAAAAI4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-23T06:00:50.769Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "ReportsForm.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\kali\\source\\repos\\shifohona\\ReportsForm.cs",
+              "RelativeDocumentMoniker": "ReportsForm.cs",
+              "ToolTip": "C:\\Users\\kali\\source\\repos\\shifohona\\ReportsForm.cs [Design]",
+              "RelativeToolTip": "ReportsForm.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-23T05:59:22.517Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "AppointmentsForm.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\kali\\source\\repos\\shifohona\\AppointmentsForm.cs",
+              "RelativeDocumentMoniker": "AppointmentsForm.cs",
+              "ToolTip": "C:\\Users\\kali\\source\\repos\\shifohona\\AppointmentsForm.cs [Design]",
+              "RelativeToolTip": "AppointmentsForm.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-23T06:03:11.777Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "AppointmentsForm.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\kali\\source\\repos\\shifohona\\AppointmentsForm.Designer.cs",
+              "RelativeDocumentMoniker": "AppointmentsForm.Designer.cs",
+              "ToolTip": "C:\\Users\\kali\\source\\repos\\shifohona\\AppointmentsForm.Designer.cs",
+              "RelativeToolTip": "AppointmentsForm.Designer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-24T12:21:54.596Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "DatabaseHelper.cs",
+              "DocumentMoniker": "C:\\Users\\kali\\source\\repos\\shifohona\\DatabaseHelper.cs",
+              "RelativeDocumentMoniker": "DatabaseHelper.cs",
+              "ToolTip": "C:\\Users\\kali\\source\\repos\\shifohona\\DatabaseHelper.cs",
+              "RelativeToolTip": "DatabaseHelper.cs",
+              "ViewState": "AgIAAJEAAAAAAAAAAAAswLIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-23T05:52:21.46Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\kali\\source\\repos\\shifohona\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "C:\\Users\\kali\\source\\repos\\shifohona\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAqwBIAAAAwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-23T05:51:29.364Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
